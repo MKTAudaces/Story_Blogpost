@@ -25,7 +25,8 @@ Repositório de referência: https://github.com/MKTAudaces/Story_Blogpost
 - COPY 4 (link) → título + subtítulo (Tela 5)
 - Lista de negritos por copy (palavras exatas). Copiar/colar perde o negrito. Se a lista não vier, monte com negritos sugeridos e peça confirmação na resposta, listando tela por tela. O usuário costuma destacar a primeira expressão do título + o tema (ex.: "**Erros comuns** ... **ficha técnica**", "**Melhores** ... **tecido de algodão**").
 - Negritos do texto da Tela 2 e do subtítulo da Tela 5 só mudam se o usuário pedir.
-- Fotos: o usuário arrasta as imagens para o canvas e nomeia 1–5 (às vezes aparecem como "1 1", "2 1": use o primeiro número). Confira o conteúdo de cada uma (screenshot) e case pela copy; avise se trocar. O usuário pode pedir para inverter fotos depois.
+- Fotos — caminho automático (padrão quando o canvas está vazio): baixe as imagens dos próprios artigos em audaces.com (`og:image` + imagens `wp-content/uploads/AAAA/MM/<slug>-*.webp` do corpo do post; ignore banners e dropdowns). Monte uma folha de contato, escolha 5 (Telas 1 e 2 vêm do artigo da COPY 1, use fotos diferentes), converta para JPG e envie com `upload_assets` (count 5, `currentPageId` da página da semana), POST multipart com arquivos `1.jpg`…`5.jpg` (o nome vira a camada). Diga quais fotos usou.
+- Fotos — caminho manual: o usuário arrasta as imagens para o canvas e nomeia 1–5 (às vezes aparecem como "1 1", "2 1": use o primeiro número). Confira o conteúdo de cada uma (screenshot) e case pela copy; avise se trocar. O usuário pode pedir para inverter fotos depois.
 - Os links do SharePoint no briefing NÃO são acessíveis (exigem login e o host é bloqueado). Use só as fotos do canvas.
 - Nomes de arquivo antigos do PSD: Op3_slide1 = Tela 1, Op3_slide2 = Tela 2, Op2 foto e fundo escuro = Tela 3, Op2 foto e fundo claro = Tela 4, Op1 = Tela 5.
 
@@ -56,7 +57,8 @@ Repositório de referência: https://github.com/MKTAudaces/Story_Blogpost
 - Fontes: Sora (Regular, SemiBold, ExtraBold) e Poppins (Regular, Medium, Bold). Line-height 120%.
 
 ## Limitações conhecidas
-- No ambiente em nuvem, mcp.figma.com (upload_assets) e SharePoint são bloqueados. Caminho confiável: o usuário arrasta as fotos no canvas (nomeadas 1–5) e você reaproveita o imageHash.
+- SharePoint é bloqueado (403, exige login). `upload_assets` (mcp.figma.com) e audaces.com funcionam (testado em 01-12). Se o upload falhar, volte ao caminho manual: o usuário arrasta as fotos no canvas (nomeadas 1–5) e você reaproveita o imageHash.
+- `figma.createImageAsync` não é suportado no `use_figma`.
 - Não transcreva imagens em base64 longas para `figma.createImage` (erros de cópia).
 - Não use propriedades de texto de componente para títulos com negrito misto (perde o negrito); edite o texto direto na instância.
 - Sem acesso de escrita ao GitHub: para atualizar o repositório, gere os arquivos e o usuário faz o upload pelo site.

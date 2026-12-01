@@ -1,5 +1,9 @@
 # Histórico
 
+## 2026-12-01 (2)
+- Fotos automáticas: o Claude baixa as imagens dos artigos do blog (audaces.com) e envia para o Figma com `upload_assets`. Arrastar as fotos para o canvas passa a ser opcional.
+- Adicionado o exemplo da semana 01-12.
+
 ## 2026-12-01
 - Primeira versão do repositório.
 - Skill atualizada:

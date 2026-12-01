@@ -22,13 +22,13 @@ Fluxo para montar toda semana os **stories de blogpost** da Audaces no Figma: **
 
 ## Como usar toda semana (com o Claude)
 
-1. No Figma, crie a página `Semana DD-MM` e arraste as 5 fotos para o canvas, nomeadas **1 a 5** (1 = Tela 1 … 5 = Tela 5).
+1. No Figma, crie a página `Semana DD-MM`. As fotos são opcionais: se a página estiver vazia, o Claude baixa as imagens dos próprios artigos do blog e sobe no Figma. Se preferir fotos específicas, arraste-as para o canvas nomeadas **1 a 5** (1 = Tela 1 … 5 = Tela 5).
 2. Copie `exemplos/briefing-modelo.md`, preencha e mande para o Claude junto com o link da página. **Inclua a lista de negritos**, porque o negrito some quando a copy é colada.
 3. O Claude monta as 5 telas a partir dos componentes. Ele aplica a copy e os negritos, enquadra as fotos, reduz a fonte quando o texto é longo e coloca as notas de link acima de cada tela.
 4. Revise. Se precisar, peça ajustes como "inverte as fotos 4 e 5" ou "negrito em ...".
 5. Exporte: selecione as 5 telas e clique em **Export** (PNG 1x já configurado).
 
-> Os links do SharePoint no briefing não abrem do lado do Claude. As fotos precisam estar no canvas do Figma.
+> Os links do SharePoint no briefing não abrem do lado do Claude. Ou ele usa as imagens dos artigos do blog, ou você coloca as fotos no canvas.
 
 ### Mapeamento
 
